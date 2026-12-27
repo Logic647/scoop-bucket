@@ -1,10 +1,10 @@
 {
-    "version": "0.8.1",
+    "version": "0.8.2",
     "description": "Local-first knowledge base for personal developers: agent sessions, memory, personas — connect and continue.",
     "homepage": "https://github.com/Logic647/MemorySQL",
     "license": "MIT",
-    "url": "https://github.com/Logic647/MemorySQL/releases/download/v0.8.1/MemorySQL-Setup-0.8.1.exe#/dl.7z",
-    "hash": "5afb9d7deda9270c111bf1fbc90011786120260f1db0f124db216b25f8bb9383",
+    "url": "https://github.com/Logic647/MemorySQL/releases/download/v0.8.2/MemorySQL-Setup-0.8.2.exe#/dl.7z",
+    "hash": "524625d65a581bb8668c056e438313f8541525e49d3672e8dc627a06d11f5a52",
     "shortcuts": [
         [
             "MemorySQL.exe",
